@@ -1,0 +1,24 @@
+.grupo {
+    width: 200px;
+    height: 150px;
+    background: rgb(233, 116, 7) url(borboleta.jpg) no-repeat;
+    border: 10px dotted burlywood;
+    padding: 10px;
+    -webkit-background-size: cover;
+}
+
+#quadro1 {
+    -webkit-background-origin: border-box;
+}
+
+#quadro2 {
+    -webkit-background-origin: padding-box;
+}
+
+#quadro3 {
+    -webkit-background-origin: content-box;
+}
+
+p{
+    background-color: white;
+}
